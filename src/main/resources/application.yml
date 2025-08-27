@@ -12,6 +12,12 @@ spring:
     username: root
     password: root
   # mybatis-plus 配置
+  profiles:
+    active: local
+  # 调整文件上传的限制大小
+  servlet:
+    multipart:
+      max-file-size: 10MB
 mybatis-plus:
   configuration:
     map-underscore-to-camel-case: false

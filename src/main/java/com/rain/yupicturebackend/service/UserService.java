@@ -50,7 +50,7 @@ public interface UserService extends IService<User> {
     LoginUserVO getLoginUserVO(User user);
 
     /**
-     * 获取当前登录用户
+//     * 获取当前登录用户
      *
      * @param request 请求对象
      * @return 用户
@@ -85,4 +85,13 @@ public interface UserService extends IService<User> {
      * @return
      */
     public QueryWrapper<User> getQueryWrapper(UserQueryRequest userQueryRequest);
+
+    /**
+     * 是否为管理员
+     *
+     * @param user
+     * @return
+     */
+    boolean isAdmin(User user);
+
 }
